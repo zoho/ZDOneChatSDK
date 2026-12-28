@@ -15,7 +15,7 @@ let package = Package(
             targets: ["ZDOneChatSDK", "ZDChat", "ZohoPubSubSDK", "ZDOneChatSDKPackage"])
     ],
     dependencies: [
-        .package(url: "https://github.com/zoho/ZohoDeskPlatformUIKit.git", exact: "2.1.0-beta.2"),
+        .package(url: "https://github.com/zoho/ZohoDeskPlatformUIKit.git", exact: "2.1.0-beta.4"),
         .package(url: "https://github.com/zoho/ZDHelperKit-iOS.git", exact: "2.1.0")
     ],
     targets: [
